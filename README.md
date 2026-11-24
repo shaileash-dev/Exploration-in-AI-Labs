@@ -1,1 +1,1 @@
-# Exploration-in-AI-Labs
+# Exploration-in-AI-Lab
